@@ -35,3 +35,11 @@ Unlike some other ASCII art generators, FIGlet doesn't have a character limit, w
 ![fortune_img](https://static1.makeuseofimages.com/wordpress/wp-content/uploads/2022/01/fortune-tool-fun.png?q=50&fit=crop&w=750&dpr=1.5)
 
 Want to read a quote? Maybe something funny, or perhaps an educational message? The excitement is there every time you run fortune, as you don't know what's going to hit you next. fortune is a Linux utility that returns random messages and quotes on execution.
+
+6. Xeyes
+
+![](https://static1.makeuseofimages.com/wordpress/wp-content/uploads/2022/01/xorg-xeyes.png?q=50&fit=crop&w=750&dpr=1.5)
+
+if you are someone who likes to have a pair of eyes on you every time you need to get something done, xeyes might be the best Linux tool for you. Literally, xeyes brings a pair of eyes to your desktop. The best part? The eyeballs move depending on your mouse pointer's position.
+
+Launching the program is easy. Simply type xeyes in the terminal and hit Enter. By default, the position of the eyes will be the top left, but you can easily change it using the -geometry flag.
